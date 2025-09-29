@@ -1,0 +1,5 @@
+{
+  "name": "AI Junior High Exam Quiz Generator",
+  "description": "An AI-powered tool to generate review quizzes for junior high school exams. Select a subject, specify a topic, and get a custom quiz with an answer key and a Google Forms script.",
+  "requestFramePermissions": []
+}
